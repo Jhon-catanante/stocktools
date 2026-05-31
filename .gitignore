@@ -1,0 +1,18 @@
+# Maven
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# Spring Boot
+*.log
+application-prod.properties
+
+# OS
+.DS_Store
+Thumbs.db
